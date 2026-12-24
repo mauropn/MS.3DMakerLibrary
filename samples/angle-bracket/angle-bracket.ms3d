@@ -1,0 +1,274 @@
+{
+    "comments": [
+    ],
+    "featureState": {
+        "nameSerial": 3,
+        "nextId": 3
+    },
+    "features": [
+        {
+            "dependencies": [
+            ],
+            "id": 1,
+            "kind": "Extrusion",
+            "name": "Extrusion1",
+            "operation": "new",
+            "params": [
+                {
+                    "key": "distance",
+                    "value": 30
+                }
+            ],
+            "sketch": 1,
+            "visible": true
+        },
+        {
+            "dependencies": [
+                1
+            ],
+            "id": 2,
+            "kind": "Extrusion",
+            "name": "Extrusion2",
+            "operation": "cut",
+            "params": [
+                {
+                    "key": "distance",
+                    "value": -5
+                },
+                {
+                    "key": "throughAll",
+                    "value": 1
+                }
+            ],
+            "sketch": 2,
+            "visible": true
+        }
+    ],
+    "format": "MS3DMaker",
+    "schemaVersion": 7,
+    "settings": {
+        "partType": "solid",
+        "units": "mm_g"
+    },
+    "sketchState": {
+        "nextId": 3
+    },
+    "sketches": [
+        {
+            "constraints": [
+            ],
+            "dimensions": [
+                {
+                    "entityId": 1,
+                    "id": 2,
+                    "kind": "Length",
+                    "value": 60
+                },
+                {
+                    "entityId": 3,
+                    "id": 4,
+                    "kind": "Length",
+                    "value": 5
+                },
+                {
+                    "entityId": 5,
+                    "id": 6,
+                    "kind": "Length",
+                    "value": 55
+                },
+                {
+                    "entityId": 7,
+                    "id": 8,
+                    "kind": "Length",
+                    "value": 35
+                },
+                {
+                    "entityId": 9,
+                    "id": 10,
+                    "kind": "Length",
+                    "value": 5
+                },
+                {
+                    "entityId": 11,
+                    "id": 12,
+                    "kind": "Length",
+                    "value": 40
+                }
+            ],
+            "entities": [
+                {
+                    "h": 0,
+                    "id": 1,
+                    "kind": "Line",
+                    "p0": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "p1": {
+                        "u": 60,
+                        "v": 0
+                    },
+                    "r": 0,
+                    "w": 0
+                },
+                {
+                    "h": 0,
+                    "id": 3,
+                    "kind": "Line",
+                    "p0": {
+                        "u": 60,
+                        "v": 0
+                    },
+                    "p1": {
+                        "u": 60,
+                        "v": 5
+                    },
+                    "r": 0,
+                    "w": 0
+                },
+                {
+                    "h": 0,
+                    "id": 5,
+                    "kind": "Line",
+                    "p0": {
+                        "u": 60,
+                        "v": 5
+                    },
+                    "p1": {
+                        "u": 5,
+                        "v": 5
+                    },
+                    "r": 0,
+                    "w": 0
+                },
+                {
+                    "h": 0,
+                    "id": 7,
+                    "kind": "Line",
+                    "p0": {
+                        "u": 5,
+                        "v": 5
+                    },
+                    "p1": {
+                        "u": 5,
+                        "v": 40
+                    },
+                    "r": 0,
+                    "w": 0
+                },
+                {
+                    "h": 0,
+                    "id": 9,
+                    "kind": "Line",
+                    "p0": {
+                        "u": 5,
+                        "v": 40
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 40
+                    },
+                    "r": 0,
+                    "w": 0
+                },
+                {
+                    "h": 0,
+                    "id": 11,
+                    "kind": "Line",
+                    "p0": {
+                        "u": 0,
+                        "v": 40
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 0,
+                    "w": 0
+                }
+            ],
+            "id": 1,
+            "name": "",
+            "nextId": 13,
+            "plane": "XZ",
+            "visible": true
+        },
+        {
+            "constraints": [
+            ],
+            "dimensions": [
+                {
+                    "entityId": 1,
+                    "id": 2,
+                    "kind": "Radius",
+                    "value": 3
+                },
+                {
+                    "entityId": 3,
+                    "id": 4,
+                    "kind": "Radius",
+                    "value": 3
+                }
+            ],
+            "entities": [
+                {
+                    "h": 0,
+                    "id": 1,
+                    "kind": "Circle",
+                    "p0": {
+                        "u": 25,
+                        "v": 15
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 3,
+                    "w": 0
+                },
+                {
+                    "h": 0,
+                    "id": 3,
+                    "kind": "Circle",
+                    "p0": {
+                        "u": 48,
+                        "v": 15
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 3,
+                    "w": 0
+                }
+            ],
+            "face": {
+                "count": 8,
+                "feature": 1,
+                "index": 1,
+                "normal": [
+                    0,
+                    0,
+                    1
+                ],
+                "origin": [
+                    0,
+                    0,
+                    0
+                ],
+                "x": [
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "id": 2,
+            "name": "",
+            "nextId": 5,
+            "plane": "Face",
+            "visible": true
+        }
+    ],
+    "thumbnail": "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",
+    "title": "angle-bracket"
+}

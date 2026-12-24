@@ -1,0 +1,86 @@
+{
+    "format": "ms3dmaker-samples",
+    "samples": [
+        {
+            "author": "MS3DMaker",
+            "category": {
+                "en": "Mechanical parts",
+                "pt_BR": "Peças mecânicas"
+            },
+            "description": {
+                "en": "L profile extruded, with two holes cut through.",
+                "pt_BR": "Perfil em L extrudado, com dois furos passantes."
+            },
+            "file": "samples/angle-bracket/angle-bracket.ms3d",
+            "id": "angle-bracket",
+            "license": "MIT",
+            "name": {
+                "en": "Angle bracket",
+                "pt_BR": "Cantoneira"
+            },
+            "picture": "samples/angle-bracket/angle-bracket.png",
+            "updated": "2026-12-17"
+        },
+        {
+            "author": "MS3DMaker",
+            "category": {
+                "en": "Mechanical parts",
+                "pt_BR": "Peças mecânicas"
+            },
+            "description": {
+                "en": "Disk with a boss, a bore and six bolt holes.",
+                "pt_BR": "Disco com ressalto, furo central e seis furos para parafusos."
+            },
+            "file": "samples/flange/flange.ms3d",
+            "id": "flange",
+            "license": "MIT",
+            "name": {
+                "en": "Flange",
+                "pt_BR": "Flange"
+            },
+            "picture": "samples/flange/flange.png",
+            "updated": "2026-12-17"
+        },
+        {
+            "author": "MS3DMaker",
+            "category": {
+                "en": "3D printing",
+                "pt_BR": "Impressão 3D"
+            },
+            "description": {
+                "en": "A model in STEP, to show files from other programs.",
+                "pt_BR": "Um modelo em STEP, para mostrar arquivos de outros programas."
+            },
+            "file": "samples/hex-spacer/hex-spacer.step",
+            "id": "hex-spacer",
+            "license": "MIT",
+            "name": {
+                "en": "Hex spacer (STEP)",
+                "pt_BR": "Espaçador sextavado (STEP)"
+            },
+            "picture": "samples/hex-spacer/hex-spacer.png",
+            "updated": "2026-12-17"
+        },
+        {
+            "author": "MS3DMaker",
+            "category": {
+                "en": "Mechanical parts",
+                "pt_BR": "Peças mecânicas"
+            },
+            "description": {
+                "en": "Plate with four corner holes and a centre opening.",
+                "pt_BR": "Placa com quatro furos nos cantos e uma abertura central."
+            },
+            "file": "samples/mounting-plate/mounting-plate.ms3d",
+            "id": "mounting-plate",
+            "license": "MIT",
+            "name": {
+                "en": "Mounting plate",
+                "pt_BR": "Placa de fixação"
+            },
+            "picture": "samples/mounting-plate/mounting-plate.png",
+            "updated": "2026-12-17"
+        }
+    ],
+    "version": 1
+}
