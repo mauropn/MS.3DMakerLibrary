@@ -1,0 +1,206 @@
+{
+    "comments": [
+    ],
+    "featureState": {
+        "nameSerial": 1,
+        "nextId": 1
+    },
+    "features": [
+    ],
+    "format": "MS3DMaker",
+    "schemaVersion": 7,
+    "settings": {
+        "partType": "solid",
+        "units": "mm_g"
+    },
+    "sketchState": {
+        "nextId": 2
+    },
+    "sketches": [
+        {
+            "constraints": [
+                {
+                    "entityA": 21,
+                    "entityB": -1,
+                    "id": 27,
+                    "kind": "FixedLength",
+                    "value": 62.0761566408631
+                }
+            ],
+            "dimensions": [
+                {
+                    "entityId": 21,
+                    "id": 22,
+                    "kind": "Radius",
+                    "value": 62.0761566408631
+                },
+                {
+                    "entityId": 30,
+                    "id": 31,
+                    "kind": "Length",
+                    "value": 58.01968220313296
+                },
+                {
+                    "entityId": 33,
+                    "id": 34,
+                    "kind": "Length",
+                    "value": 7.535023662744521
+                },
+                {
+                    "entityId": 36,
+                    "id": 37,
+                    "kind": "Length",
+                    "value": 46.7171467090162
+                },
+                {
+                    "entityId": 39,
+                    "id": 40,
+                    "kind": "Length",
+                    "value": 5.274516563921196
+                }
+            ],
+            "drawnDimensions": [
+                {
+                    "a": {
+                        "entity": 21,
+                        "index": 4,
+                        "part": "point"
+                    },
+                    "b": {
+                        "entity": 0,
+                        "index": 0,
+                        "part": "point"
+                    },
+                    "direction": "horizontal",
+                    "id": 25,
+                    "locked": 137.696176161856,
+                    "text": {
+                        "u": 23.229947679689772,
+                        "v": 123.42570651333291
+                    }
+                },
+                {
+                    "a": {
+                        "entity": 21,
+                        "index": 0,
+                        "part": "round"
+                    },
+                    "b": {
+                        "entity": 21,
+                        "index": 0,
+                        "part": "round"
+                    },
+                    "direction": "aligned",
+                    "id": 26,
+                    "text": {
+                        "u": -75.79904600803522,
+                        "v": -2.5435921419359033
+                    }
+                },
+                {
+                    "a": {
+                        "entity": 21,
+                        "index": 4,
+                        "part": "point"
+                    },
+                    "b": {
+                        "entity": 0,
+                        "index": 0,
+                        "part": "point"
+                    },
+                    "direction": "vertical",
+                    "id": 28,
+                    "locked": 92.20101039094195,
+                    "text": {
+                        "u": 17.99801696222786,
+                        "v": -193.48410340156528
+                    }
+                }
+            ],
+            "entities": [
+                {
+                    "h": 0,
+                    "id": 21,
+                    "kind": "Circle",
+                    "p0": {
+                        "u": 137.696176161856,
+                        "v": -92.20101039094195
+                    },
+                    "p1": {
+                        "u": 42.73234807310194,
+                        "v": -28.996950503692755
+                    },
+                    "r": 62.0761566408631,
+                    "w": 0
+                },
+                {
+                    "h": 48.718968755269685,
+                    "id": 30,
+                    "kind": "Rectangle",
+                    "p0": {
+                        "u": -135.42807677308738,
+                        "v": -171.7252540638176
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 0,
+                    "w": 58.01968220313296
+                },
+                {
+                    "h": -34.24250154473128,
+                    "id": 33,
+                    "kind": "Rectangle",
+                    "p0": {
+                        "u": -100.01346555818805,
+                        "v": -171.5536013372578
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 0,
+                    "w": 7.535023662744521
+                },
+                {
+                    "h": -57.153668877745176,
+                    "id": 36,
+                    "kind": "Rectangle",
+                    "p0": {
+                        "u": -66.10585907583763,
+                        "v": 87.93901101150833
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 0,
+                    "w": 46.7171467090162
+                },
+                {
+                    "h": 3.7004155048046243,
+                    "id": 39,
+                    "kind": "Rectangle",
+                    "p0": {
+                        "u": 53.70101716180061,
+                        "v": 62.43784290173937
+                    },
+                    "p1": {
+                        "u": 0,
+                        "v": 0
+                    },
+                    "r": 0,
+                    "w": -5.274516563921196
+                }
+            ],
+            "id": 1,
+            "name": "",
+            "nextId": 42,
+            "plane": "XZ",
+            "visible": true
+        }
+    ],
+    "thumbnail": "iVBORw0KGgoAAAANSUhEUgAAAUAAAADwCAIAAAD+Tyo8AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC0UlEQVR4nO3TQQ0AIBDAMMC/58MDH7KkVbDP9swsoOn8DgDeGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQZmAIMzCEGRjCDAxhBoYwA0OYgSHMwBBmYAgzMIQZGMIMDGEGhjADQ5iBIczAEGZgCDMwhBkYwgwMYQaGMANDmIEhzMAQdgEwoQTdwgTjDAAAAABJRU5ErkJggg==",
+    "title": "Cubo mais torus"
+}

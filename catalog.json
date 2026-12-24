@@ -1,0 +1,16 @@
+{
+    "format": "ms3dmaker-samples",
+    "samples": [
+        {
+            "author": "mauropn",
+            "category": "Peças mecânicas",
+            "file": "samples/aula-01-6edc51/aula-01-6edc51.ms3d",
+            "id": "aula-01-6edc51",
+            "license": "MIT",
+            "name": "Aula 01",
+            "picture": "samples/aula-01-6edc51/aula-01-6edc51.png",
+            "updated": "2026-12-24"
+        }
+    ],
+    "version": 1
+}
