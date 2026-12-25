@@ -80,6 +80,16 @@
             },
             "picture": "samples/mounting-plate/mounting-plate.png",
             "updated": "2026-12-17"
+        },
+        {
+            "author": "mauropn",
+            "category": "Mechanical parts",
+            "file": "samples/texto-ms3d-0b3293/texto-ms3d-0b3293.ms3d",
+            "id": "texto-ms3d-0b3293",
+            "license": "MIT",
+            "name": "Texto.ms3d",
+            "picture": "samples/texto-ms3d-0b3293/texto-ms3d-0b3293.png",
+            "updated": "2026-12-25"
         }
     ],
     "version": 1
